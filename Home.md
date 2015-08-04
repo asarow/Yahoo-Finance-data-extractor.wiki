@@ -30,7 +30,7 @@ The Yahoo! Finance data extractor is a tool which allows quick retrieval of basi
 ## Quick Notes
 The data extractor is not affiliated nor endorsed by Yahoo!. The data extractor relies on the Yahoo Query Language platform (YQL) and uses the YQL Console to fetch data from the Yahoo! Finance database. The YQL terms of use can be found [here](https://policies.yahoo.com/us/en/yahoo/terms/product-atos/yql/index.htm). The powered by Yahoo! logo is required per the attribution requirements found [here](https://developer.yahoo.com/attribution/). YQL usage limits can be found [here](https://developer.yahoo.com/yql/guide/usage_info_limits.html).
 
-The data extractor does not work with any other platforms (i.e. Google Finance, Reuters). Because the data extractor relies on the YQL platform, the data extractor may fail to work if any changes are made to the YQL platform, Yahoo! Finance database, or any unforeseen issues on Yahoo!'s end. 
+The data extractor does not work with any other platforms (i.e. Google Finance, Reuters). Because the data extractor relies on the YQL platform, the data extractor may fail to work if any changes are made to the YQL platform, Yahoo! Finance database, or if there are any unforeseen issues on Yahoo!'s end. 
 
 ## Version notices:
 ### 1.0
