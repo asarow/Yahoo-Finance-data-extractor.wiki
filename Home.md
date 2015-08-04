@@ -22,7 +22,7 @@ The Yahoo! Finance data extractor is a tool which allows quick retrieval of basi
 
 3.  Run.  
 
-    `javac -cp ../lib/poi-3.12/poi-3.12-20150511.jar:. dev/stockanalyzer/*/*.java`
+    `java -cp ../lib/poi-3.12/poi-3.12-20150511.jar:. dev/stockanalyzer/main.StockMain`  
 
 ## Known issues
 - GUI does not appear on certain Mac OS X systems.
