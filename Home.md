@@ -1,0 +1,22 @@
+# Data Extractor
+The Yahoo! Finance data extractor is a tool which allows quick retrieval of basic stock information, financial statements, and the ability to export financial statements in an excel-friendly format.
+
+## Features
+* An easy to use Graphical User Interface which displays basic financial information
+* A search bar for retrieving stock information of most publicly-traded companies
+* An option to quickly build and view the company's income statement, balance sheet, and statement of cash flows
+* An option to view annual or quarterly financial statements
+* The ability to export annual or quarterly financial statements in an excel-friendly format
+
+## Quick Notes
+The data extractor is not affiliated nor endorsed by Yahoo!. The data extractor relies on the Yahoo Query Language platform (YQL) and uses the YQL Console to fetch data from the Yahoo! Finance database. The YQL terms of use can be found [here](https://policies.yahoo.com/us/en/yahoo/terms/product-atos/yql/index.htm). The powered by Yahoo! logo is required per the attribution requirements found [https://developer.yahoo.com/attribution/](here). YQL usage limits can be found [here](https://developer.yahoo.com/yql/guide/usage_info_limits.html).
+
+The data extractor does not work with any other platforms (i.e. Google Finance, Reuters). Because the data extractor relies on the YQL platform, the data extractor may fail to work if any changes are made to the YQL platform, Yahoo! Finance database, or any unforeseen issues on Yahoo!'s end. 
+
+## Version notices:
+### 1.0
+- First completely functioning build. 
+
+
+
+
