@@ -8,6 +8,25 @@ The Yahoo! Finance data extractor is a tool which allows quick retrieval of basi
 * An option to view annual or quarterly financial statements
 * The ability to export annual or quarterly financial statements in an excel-friendly format
 
+## How to run
+1.  Clone the repository from github.  
+
+    `git clone git@github.com:asarow/Yahoo-Finance-data-extractor.git`
+
+2.  Navigate to the Yahoo-Finance-data-extractor directory. Then the src directory. Compile.  
+
+    `cd Yahoo-Finance-data-extractor/src`  
+
+    `javac -cp ../lib/poi-3.12/poi-3.12-20150511.jar:. dev/stockanalyzer/*/*.java`  
+
+
+3.  Run.  
+
+    `javac -cp ../lib/poi-3.12/poi-3.12-20150511.jar:. dev/stockanalyzer/*/*.java`
+
+## Known issues
+- GUI does not appear on certain Mac OS X systems.
+
 ## Quick Notes
 The data extractor is not affiliated nor endorsed by Yahoo!. The data extractor relies on the Yahoo Query Language platform (YQL) and uses the YQL Console to fetch data from the Yahoo! Finance database. The YQL terms of use can be found [here](https://policies.yahoo.com/us/en/yahoo/terms/product-atos/yql/index.htm). The powered by Yahoo! logo is required per the attribution requirements found [here](https://developer.yahoo.com/attribution/). YQL usage limits can be found [here](https://developer.yahoo.com/yql/guide/usage_info_limits.html).
 
