@@ -17,22 +17,27 @@ The Yahoo! Finance data extractor is a tool which allows quick retrieval of basi
 
     `cd Yahoo-Finance-data-extractor/src`  
 
-    `javac -cp ../lib/poi-3.12/poi-3.12-20150511.jar:. dev/stockanalyzer/*/*.java`  
+    `javac -cp ../lib/YahooFinanceYQLWrapper.jar:../lib/poi-3.12/poi-3.12-20150511.jar:. dev/stockanalyzer/*/*.java`  
 
 
 3.  Run.  
 
-    `java -cp ../lib/poi-3.12/poi-3.12-20150511.jar:. dev/stockanalyzer/main.StockMain`  
+    `java -cp ../lib/YahooFinanceYQLWrapper.jar:../lib/poi-3.12/poi-3.12-20150511.jar:. dev/stockanalyzer/main.StockMain`  
 
 ## Known issues
-- GUI does not appear on certain Mac OS X systems.
+- GUI does not appear on certain Mac OS X versions.
+- Current Assets/Assets is not appearing for balance sheet.
 
 ## Quick Notes
-The data extractor is not affiliated nor endorsed by Yahoo!. The data extractor relies on the Yahoo Query Language platform (YQL) and uses the YQL Console to fetch data from the Yahoo! Finance database. The YQL terms of use can be found [here](https://policies.yahoo.com/us/en/yahoo/terms/product-atos/yql/index.htm). The powered by Yahoo! logo is required per the attribution requirements found [here](https://developer.yahoo.com/attribution/). YQL usage limits can be found [here](https://developer.yahoo.com/yql/guide/usage_info_limits.html).
+The data extractor is not affiliated nor endorsed by Yahoo!. The data extractor relies on the Yahoo Query Language platform (YQL) and uses the YQL Console to fetch data from the Yahoo! Finance database. The YQL terms of use can be found [here](https://policies.yahoo.com/us/en/yahoo/terms/product-atos/yql/index.htm). YQL usage limits can be found [here](https://developer.yahoo.com/yql/guide/usage_info_limits.html).
 
 The data extractor does not work with any other platforms (i.e. Google Finance, Reuters). Because the data extractor relies on the YQL platform, the data extractor may fail to work if any changes are made to the YQL platform, Yahoo! Finance database, or if there are any unforeseen issues on Yahoo!'s end. 
 
 ## Version notices:
+
+###1.1
+- Used YQLWrapper as found [here](https://github.com/asarow/Yahoo-Query-Language-Wrapper) to replace data extraction code.
+
 ### 1.0
 - First completely functioning build. 
 
